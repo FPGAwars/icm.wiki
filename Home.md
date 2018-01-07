@@ -1,5 +1,11 @@
 The _Icestudio collections manager_ is a cli tool that helps to create and update an _Icestudio collection_ with the following commands.
 
+# Installation
+
+`pip install icm`
+
+# Commands
+
 ## icm create
 
 ```

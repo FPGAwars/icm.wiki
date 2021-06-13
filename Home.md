@@ -42,7 +42,32 @@ make cenv
 make deps
 ```
 
+### Running icm
 
+You can now modify the **python source files** for adding your new features / bug fixed. Once your are done type these commands:
+
+* **Check that everything is ok**:
+
+```
+make tox
+```
+If everything was ok you should see something like this:
+
+```
+(env) obijuan@Hoth:~/test/icm$ make tox
+python -m tox
+[...]
+py38 run-test: commands[1] | flake8 icm
+py38 run-test: commands[2] | pylint icm
+
+--------------------------------------------------------------------
+Your code has been rated at 10.00/10 (previous run: 10.00/10, +0.00)
+
+___________________________________ summary ____________________________________
+  py38: commands succeeded
+  congratulations :)
+(env) obijuan@Hoth:~/test/icm$
+```
 
 TODO
 

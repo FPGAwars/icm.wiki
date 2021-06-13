@@ -86,7 +86,31 @@ icm, version 0.4.8
 
 ### Releasing a new version
 
+When you have finished a new feature or a bug has been fixed it is time for releasing! Follow these steps:
 
+* Update the version number in the file `icm/__init__.py`
+
+For example, change the current number:
+
+```python
+VERSION = (0, 4, 8)
+```
+
+To the new one:
+
+```python
+VERSION = (0, 4, 9)
+```
+
+* Make sure all the test are passed:
+
+```
+make tox
+```
+
+* Commit/push your changes  
+* Create a new Release in the github repo page. Once it is finished, it will be automatically packed and published on the Pypi repo
+* You are done!
 
 TODO
 

@@ -108,8 +108,8 @@ VERSION = (0, 4, 9)
 make tox
 ```
 
-* Commit/push your changes  
-* Create a new Release in the github repo page. Once it is finished, it will be automatically packed and published on the Pypi repo
+* **Commit/push your changes**  
+* **Create a new Release in the github repo** page. Once it is finished, it will be automatically packed and published on the Pypi repo
 * You are done!
 
 TODO

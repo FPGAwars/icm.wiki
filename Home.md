@@ -2,6 +2,8 @@
 
 ## Developers
 
+Instructions for developers or people that want to contribute to this project
+
 ### Tools needed
 
 * **Python 3**. The icm is programmed in Python language

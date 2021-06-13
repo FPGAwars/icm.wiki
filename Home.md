@@ -116,9 +116,6 @@ make tox
 * **Create a new Release in the github repo** page. Once it is finished, it will be automatically packed and published on the Pypi repo
 * You are done!
 
-TODO
-
-
 -------
 ![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)
 

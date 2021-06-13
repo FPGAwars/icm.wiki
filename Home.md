@@ -69,6 +69,23 @@ ___________________________________ summary ____________________________________
 (env) obijuan@Hoth:~/test/icm$
 ```
 
+* **Install icm** in your python environment
+
+```
+make install
+```
+
+* **Run icm**. For example, you can check the version:
+
+```
+(env) obijuan@Hoth:~/test/icm$ icm --version
+icm, version 0.4.8
+```
+
+### Releasing a new version
+
+
+
 TODO
 
 

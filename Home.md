@@ -1,5 +1,9 @@
 ![](https://github.com/FPGAwars/icm/raw/master/wiki/Logo/icm-github.svg)  
 
+## Introduction
+
+TODO
+
 ## Developers
 
 Instructions for developers or people that want to contribute to this project
